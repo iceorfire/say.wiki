@@ -1,0 +1,14 @@
+Welcome to the say wiki!
+
+This is the first wiki about the say project.
+
+This project start at my first year of my university time while i was serve all my time to do ACM.
+
+Then i spend all my university to do the ACM ,so i can't do it at the github.
+
+I got a bad answer from ACM, but i have had a happy tour when i spend time on OnlineJudge such as codevs ,51nod ,
+codeforces ,nyoj .
+I start a new OJ(www.sqacm.cn) when i got retired from ACM.
+
+This is all i want say.
+
